@@ -9,7 +9,7 @@
 
 ## Core product fields
 - Stable product ID and unique slug.
-- Product name and description, with locale-specific content.
+- Product name and description in English, Tamil and Hindi where available.
 - Category, brand/collection and tags.
 - Material and verified material claims.
 - Finish: gold tone, silver tone, or another configured finish.
@@ -20,7 +20,8 @@
 ## Variant and SKU rules
 - Each sellable variant has a unique SKU.
 - Variant attributes are structured, not embedded only in free text.
-- Price and currency are explicit; initial market currency is INR.
+- Each variant can have explicitly maintained prices in multiple enabled currencies.
+- INR is the base catalogue and settlement currency; other currencies may be enabled for display or separately configured prices.
 - Supplier cost and margin are private administrative fields.
 - Barcode and supplier reference are optional.
 - Do not claim 316L stainless steel, anti-tarnish performance, nickel-free status or water resistance without supplier evidence and an internal verification record.
@@ -38,7 +39,8 @@ Track inventory by SKU and stock location. Store on-hand and reserved quantities
 
 ## Initial acceptance criteria
 - Products can have multiple variants and media.
-- Every active variant has a unique SKU, price and stock record.
+- Every active variant has a unique SKU and a configured customer-facing price.
 - Search and category pages show only published products.
 - Out-of-stock status is derived from inventory.
 - Inventory changes are traceable and auditable.
+- Currency display is explicit and does not imply that FX conversion is a confirmed transaction price.
